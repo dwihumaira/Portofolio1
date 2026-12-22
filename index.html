@@ -8,6 +8,8 @@
     <title>My Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
@@ -56,7 +58,7 @@
                 <div class="hero-buttons">
 
                     <a href="#projects" class="button">
-                        Explore My Works ↗
+                        Explore My Works 
                     </a>
 
                     <a href="#about" class="button-outline">
@@ -262,92 +264,142 @@
     </div>
 </section>
 
-        
 <section id="projects" class="projects">
+
     <p class="eyebrow">MY SELECTED WORK</p>
     <h2>Featured Projects</h2>
+
     <p class="section-description">
         Here are some projects I've worked on.
     </p>
 
     <div class="project-grid">
 
+        <!-- PROJECT 01 -->
         <article class="project-card">
-        <div class="project-number">01</div>
-        <h3>Personal Portfolio</h3>
-        <p>
-            A personal website to showcase my background,
-            experience, skills, and selected works.
-        </p>
-        <div class="tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-        </div>
-        <a href="#home">View Project ↗</a>
-    </article>
 
-    <article class="project-card">
-        <div class="project-number">02</div>
-        <h3>Kuyus Yuk</h3>
-        <p>
-            Healthy food app design and flow exploration
-            created in Figma.
-        </p>
-        <div class="tags">
-            <span>Figma</span>
-            <span>Mobile App</span>
-        </div>
-        <a href="https://www.figma.com/design/R9xFUQlJfMOfwWWE00QWQz/Kuyus-Yuk--?m=auto&t=YTppohMy7dNjLPVn-6" target="_blank">View Figma ↗</a>
-    </article>
+            <div class="project-number">01</div>
 
-    <article class="project-card">
-        <div class="project-number">03</div>
-        <h3>Chandra Salaka</h3>
-        <p>
-            Amusement park entry app design and user flow
-            created in Figma.
-        </p>
-        <div class="tags">
-            <span>Figma</span>
-            <span>Mobile App</span>
-        </div>
-        <a href="https://www.figma.com/design/e7H00hEUHqHct2eY8vcyGW/Untitled?m=auto&t=YTppohMy7dNjLPVn-1" target="_blank">View Figma ↗</a>
-    </article>
+            <h3>Personal Portfolio</h3>
+
+            <p>
+                A personal website to showcase my background,
+                experience, skills, and selected works.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="#home" class="project-link">
+                <i data-lucide="globe"></i>
+                View Website
+            </a>
+
+        </article>
 
 
-    <article class="project-card">
+        <!-- PROJECT 02 -->
+        <article class="project-card">
 
-        <div class="project-number">04</div>
+            <div class="project-number">02</div>
 
-        <h3>Tomato Leaf Disease Detection Using ResNet50</h3>
+            <h3>Kuyus Yuk</h3>
 
-        <p>
-            An undergraduate thesis project focused on
-            tomato leaf disease classification using
-            ResNet50 and a Streamlit-based web application.
-        </p>
+            <p>
+                Healthy food app design and flow exploration
+                created in Figma.
+            </p>
 
-        <div class="tags">
-            <span>Python</span>
-            <span>TensorFlow</span>
-            <span>Keras</span>
-            <span>ResNet50</span>
-            <span>Streamlit</span>
-            <span>Deep Learning</span>
-            <span>Computer Vision</span>
-        </div>
+            <div class="tags">
+                <span>Figma</span>
+                <span>Mobile App</span>
+            </div>
 
-        <a href="https://github.com/dwihumaira/streamlit-apis"
-        target="_blank"
-        rel="noopener noreferrer">
-            View on GitHub ↗
-        </a>
+            <a href="https://www.figma.com/design/R9xFUQlJfMOfwWWE00QWQz/Kuyus-Yuk--?m=auto&t=YTppohMy7dNjLPVn-6"
+               class="project-link"
+               target="_blank"
+               rel="noopener noreferrer">
 
-    </article>
+                <i data-lucide="figma"></i>
+                View Design
+
+            </a>
+
+        </article>
+
+
+        <!-- PROJECT 03 -->
+        <article class="project-card">
+
+            <div class="project-number">03</div>
+
+            <h3>Chandra Salaka</h3>
+
+            <p>
+                Amusement park entry app design and user flow
+                created in Figma.
+            </p>
+
+            <div class="tags">
+                <span>Figma</span>
+                <span>Mobile App</span>
+            </div>
+
+            <a href="https://www.figma.com/design/e7H00hEUHqHct2eY8vcyGW/Untitled?m=auto&t=YTppohMy7dNjLPVn-1"
+               class="project-link"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i data-lucide="figma"></i>
+                View Design
+
+            </a>
+
+        </article>
+
+
+        <!-- PROJECT 04 -->
+        <article class="project-card">
+
+            <div class="project-number">04</div>
+
+            <h3>Tomato Leaf Disease Detection Using ResNet50</h3>
+
+            <p>
+                An undergraduate thesis project focused on
+                tomato leaf disease classification using
+                ResNet50 and a Streamlit-based web application.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>Keras</span>
+                <span>ResNet50</span>
+                <span>Streamlit</span>
+                <span>Deep Learning</span>
+                <span>Computer Vision</span>
+            </div>
+
+            <a href="https://github.com/dwihumaira/streamlit-apis"
+               class="project-link"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i data-lucide="github"></i>
+                View Repository
+
+            </a>
+
+        </article>
 
     </div>
+
 </section>
+
 
 
 <section id="experience" class="experience">
@@ -451,7 +503,7 @@
             <h3>Microsoft Office Specialist: Excel Associate (Excel 2019)</h3>
             <p>Microsoft</p>
             <small>2024</small>
-            <a href='https://drive.google.com/file/d/1KEZ7RwBsqfcvlrQyJkweGgFJaY5YD_dU/view?usp=sharing' target="_blank">View Certificate ↗</a>
+            <a href='https://drive.google.com/file/d/1KEZ7RwBsqfcvlrQyJkweGgFJaY5YD_dU/view?usp=sharing' target="_blank">View Certificate </a>
         </article>
 
         <article class="certificate-card">
@@ -459,7 +511,7 @@
             <h3>MikroTik Certified Network Associate (MTCNA)</h3>
             <p>MikroTik</p>
             <small>2024</small>
-            <a href="https://drive.google.com/file/d/1Qn5S0hdVZFHh309d_xWix4LF4kvqhoBj/view?usp=sharing" target="_blank">View Certificate ↗</a>
+            <a href="https://drive.google.com/file/d/1Qn5S0hdVZFHh309d_xWix4LF4kvqhoBj/view?usp=sharing" target="_blank">View Certificate </a>
         </article>
 
         <article class="certificate-card">
@@ -467,7 +519,7 @@
             <h3>Studi Independen Bersertifikat (MSIB)</h3>
             <p>Ruangguru</p>
             <small>2024</small>
-            <a href="https://drive.google.com/file/d/1dXCxJPHKRcTqbLiZUao21JIblGdhmzc3/view?usp=sharing" target="_blank">View Certificate ↗</a>
+            <a href="https://drive.google.com/file/d/1dXCxJPHKRcTqbLiZUao21JIblGdhmzc3/view?usp=sharing" target="_blank">View Certificate </a>
         </article>
 
     </div>
@@ -485,13 +537,13 @@
     <div class="contact-card">
         <div class="contact-links">
             <a href="mailto:hafizahfaturahma@gmail.com" class="button">
-                Send Email ↗
+                Send Email 
             </a>
             <a href="https://www.linkedin.com/in/dwihumaira" target="_blank" rel="noopener noreferrer" class="button-outline">
-                LinkedIn ↗
+                LinkedIn 
             </a>
             <a href="https://github.com/dwihumaira" target="_blank" rel="noopener noreferrer" class="button-outline">
-                GitHub ↗
+                GitHub 
             </a>
         </div>
 
@@ -507,6 +559,10 @@
     </footer>
 
     <script src="script.js"></script>
+
+    <script>
+    lucide.createIcons();
+    </script>
 
 </body>
 </html>

@@ -1154,3 +1154,42 @@ footer {
     }
 
 }
+
+/* PROJECT LINK BUTTONS */
+
+.project-card .project-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 11px 18px;
+    margin-top: auto;
+    align-self: flex-start;
+
+    border: 1px solid rgba(0, 200, 255, 0.3);
+    border-radius: 8px;
+
+    background: rgba(0, 200, 255, 0.04);
+    color: #00C8FF;
+
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.project-link svg {
+    width: 17px;
+    height: 17px;
+    stroke-width: 1.7;
+}
+
+.project-card .project-link:hover {
+    color: #00D6A0;
+    border-color: #00D6A0;
+    background: rgba(0, 214, 160, 0.08);
+    box-shadow: 0 0 18px rgba(0, 214, 160, 0.12);
+    transform: translateY(-2px);
+}
