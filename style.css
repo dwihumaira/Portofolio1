@@ -1056,3 +1056,101 @@ footer {
 .button-download {
     text-decoration: none;
 }
+
+
+/* HERO LAYOUT FIX */
+
+@media screen {
+
+    .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 60px;
+        min-height: 85vh;
+    }
+
+    .hero-content {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 5vw, 76px);
+        line-height: 1.1;
+    }
+
+    .hero-card {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .hero-buttons,
+    .hero-downloads {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .hero-downloads {
+        margin-top: 14px;
+    }
+
+    .button-download {
+        text-decoration: none;
+        box-sizing: border-box;
+        min-height: 46px;
+    }
+
+    .hero-note {
+        margin-top: 28px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        min-height: auto;
+    }
+
+    .hero-card {
+        max-width: 600px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero-buttons,
+    .hero-downloads {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a,
+    .hero-downloads a,
+    .hero-downloads button {
+        text-align: center;
+        justify-content: center;
+    }
+
+}
+
+/* HIDE DOWNLOAD BUTTONS IN PDF */
+
+@media print {
+
+    .hero-downloads {
+        display: none !important;
+    }
+
+}
