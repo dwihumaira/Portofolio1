@@ -1453,3 +1453,136 @@ footer {
     align-self: flex-start;
 }
 
+
+/* ==========================================
+   PDF EXPORT — DESKTOP LANDSCAPE
+========================================== */
+
+.pdf-export-container {
+    position: absolute;
+    top: 0;
+    left: -20000px;
+    width: 1440px;
+    pointer-events: none;
+}
+
+.pdf-export-page {
+    width: 1440px;
+    min-height: 810px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            ellipse 65% 45% at 20% 0%,
+            rgba(0, 200, 255, 0.18),
+            transparent 70%
+        ),
+        radial-gradient(
+            ellipse 55% 40% at 80% 0%,
+            rgba(0, 214, 160, 0.16),
+            transparent 70%
+        ),
+        #080B0D;
+
+    color: #F5F7FA;
+    font-family: 'Inter', sans-serif;
+}
+
+/* SECTION LAYOUT */
+
+.pdf-export-page section {
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    padding: 65px 8%;
+    margin: 0;
+}
+
+/* HERO */
+
+.pdf-export-page .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 60px;
+    min-height: 810px;
+}
+
+.pdf-export-page .hero-content h1 {
+    font-size: 68px;
+}
+
+.pdf-export-page .hero h1 span,
+.pdf-export-page .about-heading h2 span {
+    background: none;
+    color: #00C8FF;
+}
+
+.pdf-export-page .hero-card {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* ABOUT & JOURNEY */
+
+.pdf-export-page .about-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+}
+
+.pdf-export-page .journey-scroll {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+}
+
+.pdf-export-page .journey-item {
+    padding-bottom: 18px;
+}
+
+/* SKILLS */
+
+.pdf-export-page .skills-categories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 60px;
+}
+
+.pdf-export-page .skill-category .skill-item {
+    font-size: 15px;
+    padding: 13px 22px;
+}
+
+/* PROJECTS */
+
+.pdf-export-page .project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* CERTIFICATES */
+
+.pdf-export-page .certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* DISABLE ANIMATIONS DURING EXPORT */
+
+.pdf-export-page * {
+    animation: none !important;
+    transition: none !important;
+}
+
+/* DOWNLOAD BUTTON LOADING STATE */
+
+#downloadPortfolio:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}

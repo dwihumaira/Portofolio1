@@ -10,6 +10,12 @@
     <link rel="stylesheet" href="style.css">
 
     <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- PDF EXPORT LIBRARIES -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 
 <body>
@@ -70,10 +76,14 @@
                 <!-- DOWNLOAD BUTTONS -->
                 <div class="hero-downloads">
 
-                    <button type="button"
-                            class="button-download"
-                            onclick="window.print()">
+                    <button
+                        type="button"
+                        class="button-download"
+                        id="downloadPortfolio"
+                        onclick="downloadPortfolioPDF()">
+
                         Download Portfolio ↓
+
                     </button>
 
                     <a href="https://drive.google.com/file/d/1fRgGxh28gKSSxgq07Dpd10d7j3-XP-tL/view?usp=sharing"
