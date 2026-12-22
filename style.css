@@ -896,3 +896,39 @@ footer {
         text-align: center;
     }
 }
+
+
+/* FEATURED PROJECTS UPDATE */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.project-card .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.project-card > a {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
