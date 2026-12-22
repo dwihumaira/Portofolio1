@@ -1436,3 +1436,43 @@ footer {
     }
 
 }
+
+@media screen and (max-width: 768px) {
+
+    .about-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .about-info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .journey-card {
+        display: block;
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .journey-scroll {
+        height: 330px;
+        overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior-y: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .journey-link {
+        display: inline-flex;
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .journey-item p {
+        overflow-wrap: anywhere;
+    }
+}
